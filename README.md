@@ -89,6 +89,6 @@ I'm currently part of a strategic digital transformation project, an enterprise 
 ---
 
 <div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DanilloMonteiro&show_icons=true&theme=dark&include_all_commits=true" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DanilloMonteiro&show_icons=true&theme=dark" alt="GitHub stats"/>
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanilloMonteiro&layout=compact&langs_count=7&theme=dark" alt="Top languages"/>
 </div>
